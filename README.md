@@ -1,17 +1,17 @@
 # Type Pad
 
-[![Complete App: Free](https://img.shields.io/badge/Complete_App-Free-16a34a?style=for-the-badge)](https://hannes-software.com/type-pad/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/type-pad/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/type-pad/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/type-pad/)
+[![Complete App: Free](https://img.shields.io/badge/Complete_App-100%25_Free-16a34a?style=for-the-badge)](https://hannes-software.com/type-pad/download/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/type-pad/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/type-pad/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/type-pad/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/type-pad/)
 
-> Turn your computer keyboard into a zero-latency 16-pad drum machine and DAW VST3 instrument.
+> Turn your computer keyboard into a free 16-pad drum machine and VST3 sampler.
 
-Free Community Edition 16-pad free typing drum machine and DAW VST3 plugin with mechanical switches, acoustic kits, TR-style 808/909 percussion, and live step sequencing.
+100% free typing drum machine, 16-pad drag-and-drop sample pad, 16-step swing sequencer, and DAW VST3 plugin for Windows, macOS, and Linux — no account, no paywall.
 
 Type Pad is a 100% free native standalone drum pad studio and DAW VST3 plugin for Windows, macOS, and Linux with 6 built-in synthesized kits, drag-and-drop WAV/FLAC/MP3/OGG sampling, a 16-step swing sequencer, Note Repeat, and a 6-stage Master Bus FX rack.
 
-**Type Pad Community Edition is the complete application and is free to download and use.** Use the core workflow locally and decide from real output.
+**Type Pad is the complete application and is 100% free to download and use.** Complete Type Pad standalone application and DAW VST3 instrument plugin for Windows, macOS, and Linux—100% free forever with nothing locked behind a locked tier.
 
-[Download Community Edition](https://hannes-software.com/type-pad/download/) · [Product guide](https://hannes-software.com/type-pad/) · [Help](https://hannes-software.com/type-pad/help/) · [Report a bug](https://github.com/hannes-wan/type-pad-official/issues/new?template=bug_report.yml)
+[Download Free](https://hannes-software.com/type-pad/download/) · [Watch demo](https://hannes-software.com/watch/type-pad/) · [Product guide](https://hannes-software.com/type-pad/) · [Help](https://hannes-software.com/type-pad/help/) · [Report a bug](https://github.com/hannes-wan/type-pad-official/issues/new?template=bug_report.yml)
 
 ## Download Type Pad 0.1.1
 
@@ -28,13 +28,14 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Type Pad exists
 
 Built for fast laptop finger drumming and beat sketching without accounts, paywalls, or blank empty samplers. Computer keys, MIDI controllers, the 16-step sequencer, custom pad samples, and DAW VST3 events all drive one responsive native Rust drum engine—100% free forever.
 
-> **Free product boundary:** The Community Edition is the complete product. There is no optional tier, activation path, or feature gate.
+> **Free product boundary:** Type Pad is the complete product and is 100% free. There is no optional tier, activation path, or feature gate.
 
 ### From laptop keys to punchy 808, 909, and custom sample grooves in one launch.
 
@@ -77,8 +78,16 @@ Program swung grooves with Note Repeat (1/4–1/32T), shape your kit through Tra
 
 ## The complete application is free
 
+- 16-pad 4×4 drum grid with QWERTY keyboard (Z–V / A–F / Q–R / 1–4), Shift accents, Alt ghosts & MIDI input
+- 6 built-in zero-dependency synth kits: 808 Classic, 909 Club, Acoustic Studio, Lo-Fi Dusty, Trap Heavy & Synthwave FM
+- Drag-and-drop WAV, FLAC, MP3 & OGG custom sample loader with Pad Sculptor and 4 choke groups
+- 16-step swing groove sequencer with 6 groove presets, Tap Tempo & Note Repeat (1/4–1/32T)
+- 6-stage studio Master Bus FX: Punch, Tape Drive, Glue Compressor with GR meter, Plate Reverb, Ping-Pong Delay & Limiter
+- Native DAW VST3 Instrument plugin (Instrument|Drum) with 162 automatable parameters & host BPM sync
+- One-click stereo WAV loop export, General MIDI (.mid) drum export & saveable custom user kits
+- Live OLED spectrum monitor, Obsidian Studio dark & Porcelain Atelier light themes
 
-There is no separate edition, subscription, account requirement, activation key, or locked capability. The Community Edition is the whole instrument.
+There is no separate edition, subscription, account requirement, activation key, or locked capability. Type Pad is the complete free application.
 
 ## See the real desktop workflow
 
@@ -122,7 +131,7 @@ Type Pad is a desktop workflow. Your working files stay on the machine unless yo
 <details>
 <summary><strong>Is Type Pad completely free, including the VST3 plugin?</strong></summary>
 
-Yes. Community Edition is the complete Type Pad standalone application and TypePad.vst3 instrument plugin. All 6 factory synth kits, custom WAV/FLAC/MP3/OGG sample loading, the 16-step sequencer, Master Bus FX, WAV/MIDI export, themes, and 10 languages are permanently free with no account or paywall.
+Yes. Type Pad is 100% free: the complete standalone application and TypePad.vst3 instrument plugin—including all 6 factory synth kits, custom WAV/FLAC/MP3/OGG sample loading, the 16-step sequencer, Master Bus FX, WAV/MIDI export, themes, and 10 languages—are permanently free with no account or paywall.
 
 </details>
 

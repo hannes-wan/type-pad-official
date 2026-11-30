@@ -20,6 +20,7 @@ Type Pad is a 100% free native standalone drum pad studio and DAW VST3 plugin fo
 | Linux x64 (APPIMAGE) | [type-pad-0.1.1-linux-x64.AppImage](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.1/type-pad-0.1.1-linux-x64.AppImage) | Portable Linux desktop package |
 | Linux x64 (DEB) | [type-pad-0.1.1-linux-x64.deb](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.1/type-pad-0.1.1-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
 | Linux x64 (RPM) | [type-pad-0.1.1-linux-x64.rpm](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.1/type-pad-0.1.1-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [type-pad-0.1.1-macos-universal.dmg](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.1/type-pad-0.1.1-macos-universal.dmg) | macOS disk image |
 | Windows x64 | [type-pad-0.1.1-windows-x64-setup.exe](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.1/type-pad-0.1.1-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/type-pad/download/).

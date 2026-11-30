@@ -1,6 +1,6 @@
 # Contributing to the Type Pad community repository
 
-Thank you for helping make Type Pad more reliable and easier to use. The Community Edition is the complete free application, and this public repository is the right place for reproducible bug reports, focused workflow requests, and documentation corrections.
+Thank you for helping make Type Pad more reliable and easier to use. Type Pad is the complete 100% free application, and this public repository is the right place for reproducible bug reports, focused workflow requests, and documentation corrections.
 
 ## What belongs here
 

@@ -1,0 +1,21 @@
+# Type Pad 0.1.1 - 808 Classic
+# REAPER MIDI note names for the factory kit.
+# Open the drum MIDI item in the MIDI editor, then load this file from
+# File > Note/CC names. Each label ends with its Type Pad compact keyboard key.
+# When sharing an exported MIDI file, send this map alongside it.
+36 Kick 808 [Z]
+37 Sub Rim [X]
+38 Snare 808 [C]
+39 Hand Clap [V]
+40 Snap Snare [A]
+41 Low Tom [S]
+42 Closed Hat [D]
+43 Mid Tom [F]
+44 Pedal Hat [Q]
+45 High Tom [W]
+46 Open Hat [E]
+47 Hi Conga [R]
+48 Shaker [1]
+49 Crash [2]
+50 Cowbell [3]
+51 Ride Bell [4]

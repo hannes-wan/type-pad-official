@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE MIDINameDocument PUBLIC "-//MIDI Manufacturers Association//DTD MIDINameDocument 1.0//EN" "http://www.midi.org/dtds/MIDINameDocument10.dtd">
+<MIDINameDocument>
+  <Author>Hannes Software</Author>
+  <MasterDeviceNames>
+    <Manufacturer>Hannes Software</Manufacturer>
+    <Model>Type Pad 808 Classic</Model>
+    <CustomDeviceMode Name="808 Classic">
+      <ChannelNameSetAssignments>
+        <ChannelNameSetAssign Channel="1" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="2" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="3" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="4" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="5" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="6" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="7" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="8" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="9" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="10" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="11" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="12" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="13" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="14" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="15" NameSet="Pads"/>
+        <ChannelNameSetAssign Channel="16" NameSet="Pads"/>
+      </ChannelNameSetAssignments>
+    </CustomDeviceMode>
+    <ChannelNameSet Name="Pads">
+      <AvailableForChannels>
+        <AvailableChannel Channel="1" Available="true"/>
+        <AvailableChannel Channel="2" Available="true"/>
+        <AvailableChannel Channel="3" Available="true"/>
+        <AvailableChannel Channel="4" Available="true"/>
+        <AvailableChannel Channel="5" Available="true"/>
+        <AvailableChannel Channel="6" Available="true"/>
+        <AvailableChannel Channel="7" Available="true"/>
+        <AvailableChannel Channel="8" Available="true"/>
+        <AvailableChannel Channel="9" Available="true"/>
+        <AvailableChannel Channel="10" Available="true"/>
+        <AvailableChannel Channel="11" Available="true"/>
+        <AvailableChannel Channel="12" Available="true"/>
+        <AvailableChannel Channel="13" Available="true"/>
+        <AvailableChannel Channel="14" Available="true"/>
+        <AvailableChannel Channel="15" Available="true"/>
+        <AvailableChannel Channel="16" Available="true"/>
+      </AvailableForChannels>
+      <UsesNoteNameList Name="808 Classic Pads"/>
+      <PatchBank Name="808 Classic">
+        <PatchNameList Name="808 Classic"/>
+      </PatchBank>
+    </ChannelNameSet>
+    <NoteNameList Name="808 Classic Pads">
+      <Note Number="36" Name="Kick 808"/>
+      <Note Number="37" Name="Sub Rim"/>
+      <Note Number="38" Name="Snare 808"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="Snap Snare"/>
+      <Note Number="41" Name="Low Tom"/>
+      <Note Number="42" Name="Closed Hat"/>
+      <Note Number="43" Name="Mid Tom"/>
+      <Note Number="44" Name="Pedal Hat"/>
+      <Note Number="45" Name="High Tom"/>
+      <Note Number="46" Name="Open Hat"/>
+      <Note Number="47" Name="Hi Conga"/>
+      <Note Number="48" Name="Shaker"/>
+      <Note Number="49" Name="Crash"/>
+      <Note Number="50" Name="Cowbell"/>
+      <Note Number="51" Name="Ride Bell"/>
+    </NoteNameList>
+  </MasterDeviceNames>
+</MIDINameDocument>

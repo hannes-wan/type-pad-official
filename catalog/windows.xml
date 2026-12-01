@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.10</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Hannes Software</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Hannes Software</Company_Name>
+    <Company_WebSite_URL>https://hannes-software.com/</Company_WebSite_URL>
+    <Contact_Info>
+      <Contact_First_Name>Hannes</Contact_First_Name>
+      <Contact_Last_Name>Wan</Contact_Last_Name>
+      <Contact_Email>support@hannes-software.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Support_Email>support@hannes-software.com</Support_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Type Pad for Windows</Program_Name>
+    <Program_Version>0.1.1</Program_Version>
+    <Program_Release_Month>11</Program_Release_Month>
+    <Program_Release_Day>30</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>Minor Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>WinOther</Program_OS_Support>
+    <Program_Change_Info>Updated master bus processing and resizable pad workspace.</Program_Change_Info>
+    <Program_Category_Class>Audio &amp; Multimedia::Music Composers</Program_Category_Class>
+    <Program_System_Requirements>Windows 10 or Windows 11, x64. A VST3 host is needed only for plug-in use.</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>29483054</File_Size_Bytes>
+      <File_Size_K>28792</File_Size_K>
+      <File_Size_MB>28.12</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>drum machine,drum sampler,VST3,step sequencer,MIDI,drum pads</Keywords>
+      <Char_Desc_45>16-pad drum machine and sampler</Char_Desc_45>
+      <Char_Desc_80>Play a 16-pad drum kit from a computer keyboard or MIDI controller.</Char_Desc_80>
+      <Char_Desc_250>Type Pad is a free standalone drum machine and VST3 instrument. Play six built-in kits, drop your own one-shots onto the pads, and write patterns in the 16-step sequencer. Export a WAV or a MIDI file.</Char_Desc_250>
+      <Char_Desc_450>Type Pad turns a computer keyboard or a MIDI controller into a 16-pad drum instrument. Use one of six built-in kits, or load your own samples. Adjust velocities and swing in the 16-step sequencer. Export MIDI to play the part on another instrument or render WAV audio to keep the kit sound. The Windows download includes the standalone application and a VST3 plug-in.</Char_Desc_450>
+      <Char_Desc_2000>Type Pad is a free drum instrument for playing and writing short patterns. Its four-by-four pad grid accepts a computer keyboard or a MIDI controller. Players can start with one of six built-in synthesized kits or load their own drum samples. The 16-step sequencer supports velocity and swing. Export WAV to keep the sounds in a track, or export MIDI to edit the notes in a DAW. The Windows x64 installer includes the standalone application and the VST3 plug-in. The full instrument requires no account or activation key.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://hannes-software.com/type-pad/</Application_Info_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/hannes-wan/type-pad-official/main/catalog/windows.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://download.hannes-software.com/downloads/type-pad/type-pad-0.1.1-windows-x64-setup.exe</Primary_Download_URL>
+      <Secondary_Download_URL>https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.1/type-pad-0.1.1-windows-x64-setup.exe</Secondary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Contact support@hannes-software.com before redistributing an installer, embedding the product in another offering, or using Hannes Software trademarks outside a factual product reference.</Distribution_Permissions>
+  </Permissions>
+</XML_DIZ_INFO>

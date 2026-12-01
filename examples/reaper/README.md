@@ -8,4 +8,8 @@
 
 The file labels pitches 36 through 51. Loading it keeps the original MIDI notes, velocities and timing. Use the numbers if your DAW and Type Pad display different octave names. A kit with custom samples or renamed pads may need different labels.
 
+### Play the pattern on a General MIDI kit
+
+For a General MIDI instrument, open the [Type Pad 808 Classic to General MIDI converter](https://drumverter.com/convert/hannes-type-pad-to-general-midi/) and select your exported MIDI file. For example, Type Pad plays its shaker on note 48, while General MIDI plays that sound on note 70. The converter moves seven of the kit’s sixteen pitches and preserves the timing and velocity of the hits. To keep playing the pattern through Type Pad itself, use the original MIDI file.
+
 For playing the pattern through the instrument, see [Type Pad’s VST3 and MIDI controller setup](https://hannes-software.com/type-pad/help/vst3-daw-setup-and-midi-controllers/).

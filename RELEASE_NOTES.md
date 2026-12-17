@@ -1,7 +1,8 @@
 **Type Pad Community Edition is the complete application and is free to download and use.**
 
-Type Pad 0.1.1 refines the 16-pad drum machine and sampler with unified mix-core Master Bus DSP, AU + VST3 plugin support, and resizable SplitPane stage ergonomics.
+Type Pad 0.1.4 · Smaller downloads
 
-- Integrates mix-core master bus processing and Audio Unit (au-core) host plugin support alongside standalone QWERTY and MIDI finger drumming.
-- Polishes draggable SplitPane sequencer/sculptor panels, OLED visualizer responsiveness, and 6 synthesized factory drum kits across 10 languages.
-- Synchronizes native desktop installers and Store packaging on version 0.1.1.
+- The installers take up less space while keeping the original detail in every drum pad and kit cover.
+- Each plug-in includes its own artwork and works without the standalone app. Your saved kits and patterns sound the same.
+
+For features and platform downloads, see the official [Type Pad product page](https://hannes-software.com/type-pad/).

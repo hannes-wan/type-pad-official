@@ -224,13 +224,13 @@ Load **`TypePad.vst3`** (`Instrument|Drum` on Windows, macOS, and Linux) or **`T
 
 <div id="downloads"></div>
 
-## Download Type Pad 0.1.4
+## Download Type Pad 0.1.5
 
 Type Pad is the complete application and is 100% free to download and use.
 
-- **Linux x64 (AppImage)** [type-pad-0.1.4-linux-x64.AppImage](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.4/type-pad-0.1.4-linux-x64.AppImage) · 31.6 MiB
-- **macOS universal** [type-pad-0.1.4-macos-universal.dmg](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.4/type-pad-0.1.4-macos-universal.dmg) · 43.8 MiB
-- **Windows x64** [type-pad-0.1.4-windows-x64-setup.exe](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.4/type-pad-0.1.4-windows-x64-setup.exe) · 25.4 MiB
+- **Linux x64 (AppImage)** [type-pad-0.1.5-linux-x64.AppImage](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.5/type-pad-0.1.5-linux-x64.AppImage) · 31.7 MiB
+- **macOS universal** [type-pad-0.1.5-macos-universal.dmg](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.5/type-pad-0.1.5-macos-universal.dmg) · 44.0 MiB
+- **Windows x64** [type-pad-0.1.5-windows-x64-setup.exe](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.5/type-pad-0.1.5-windows-x64-setup.exe) · 24.8 MiB
 
 [SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/type-pad/download/)
 

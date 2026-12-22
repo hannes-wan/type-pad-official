@@ -1,8 +1,8 @@
 **Type Pad Community Edition is the complete application and is free to download and use.**
 
-Real-time audio safety and DAW host hardening for the Type Pad 16-pad keyboard drum sampler and sequencer.
+Type Pad 0.1.6: Unified VST3 plugin entry & kit reliability polish.
 
-- Hardened Type Pad 16-pad drum sampler playback, keyboard and MIDI velocity input, step sequencer timing, and master bus audio with NaN/denormal guards and bounded WAV loading.
-- Strengthened VST3 and Audio Unit standalone and hosted editor lifecycles plus atomic kit persistence across Windows, macOS, and Linux.
+- Migrated 16-pad drum plugin VST3 entry exports to the shared panic-guarded vst3-kit macro for cleaner standalone and DAW host initialization.
+- Refreshed cross-platform keyboard and MIDI velocity pad playback, audio stability, and native packaging contracts.
 
 For features and platform downloads, see the official [Type Pad product page](https://hannes-software.com/type-pad/).

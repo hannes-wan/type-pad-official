@@ -13,13 +13,13 @@ Tap Z for the kick and C for the snare. Build a beat in the 16-step sequencer wi
 
 [Download Free](https://hannes-software.com/type-pad/download/) · [Watch demo](https://hannes-software.com/watch/type-pad/) · [Product guide](https://hannes-software.com/type-pad/) · [Help](https://hannes-software.com/type-pad/help/) · [Report a bug](https://github.com/hannes-wan/type-pad-official/issues/new?template=bug_report.yml)
 
-## Download Type Pad 0.1.7
+## Download Type Pad 0.1.8
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [type-pad-0.1.7-linux-x64.AppImage](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.7/type-pad-0.1.7-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [type-pad-0.1.7-macos-universal.dmg](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.7/type-pad-0.1.7-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [type-pad-0.1.7-windows-x64-setup.exe](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.7/type-pad-0.1.7-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [type-pad-0.1.8-linux-x64.AppImage](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.8/type-pad-0.1.8-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [type-pad-0.1.8-macos-universal.dmg](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.8/type-pad-0.1.8-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [type-pad-0.1.8-windows-x64-setup.exe](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.8/type-pad-0.1.8-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/type-pad/download/).
 
@@ -84,25 +84,25 @@ There is no separate edition, subscription, account requirement, activation key,
 
 ### 16-pad keyboard drum stage
 
-![16-pad keyboard drum stage — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/keyboard-drum-pad-stage-ad71a40fc0.webp)
+![16-pad keyboard drum stage — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/keyboard-drum-pad-stage-f25b89e2e5.webp)
 
 The 808 Classic kit in the dark theme, with 16 keyboard pads, a live waveform, Pad Sculptor and the step sequencer.
 
 ### Drum pads in host sync
 
-![Drum pads in host sync — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/vst3-host-sync-trap-724d867b68.webp)
+![Drum pads in host sync — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/vst3-host-sync-trap-8655ed5e41.webp)
 
 Play the Trap Heavy kit and follow the host tempo and step sequence in the plug-in.
 
 ### Shape the master bus
 
-![Shape the master bus — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/master-bus-fx-synthwave-7b23e60554.webp)
+![Shape the master bus — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/master-bus-fx-synthwave-1de471fdc1.webp)
 
 With Synthwave FM selected, adjust punch, drive, compression, reverb and delay before the limiter.
 
 ### 909 Club in the light theme
 
-![909 Club in the light theme — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/porcelain-light-909-club-eb37b5e935.webp)
+![909 Club in the light theme — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/porcelain-light-909-club-31dbee15d3.webp)
 
 The 909 Club kit with its Pad Sculptor controls, choke groups and 16-step pattern in the light theme.
 

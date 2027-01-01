@@ -7,19 +7,19 @@
 
 100% free drum machine VST3, macOS AU, and 16-pad standalone drum sampler for Windows, macOS, and Linux. Six kits, custom WAV drops, and 16-step swing.
 
-Tap Z for the kick and C for the snare. Build a beat in the 16-step sequencer with six kits or your own WAV samples. Free standalone app and VST3 plugin.
+In the free standalone drum machine, tap a fill on your computer keyboard. Hear it loop on the 16-step grid or undo the whole pass in one go.
 
 **Type Pad is the complete application and is 100% free to download and use.** The free desktop download includes Type Pad and the VST3 instrument for Windows, macOS and Linux. The Mac download also includes an AU instrument.
 
 [Download Free](https://hannes-software.com/type-pad/download/) · [Watch demo](https://hannes-software.com/watch/type-pad/) · [Product guide](https://hannes-software.com/type-pad/) · [Help](https://hannes-software.com/type-pad/help/) · [Report a bug](https://github.com/hannes-wan/type-pad-official/issues/new?template=bug_report.yml)
 
-## Download Type Pad 0.1.8
+## Download Type Pad 0.1.9
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [type-pad-0.1.8-linux-x64.AppImage](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.8/type-pad-0.1.8-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [type-pad-0.1.8-macos-universal.dmg](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.8/type-pad-0.1.8-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [type-pad-0.1.8-windows-x64-setup.exe](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.8/type-pad-0.1.8-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [type-pad-0.1.9-linux-x64.AppImage](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.9/type-pad-0.1.9-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [type-pad-0.1.9-macos-universal.dmg](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.9/type-pad-0.1.9-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [type-pad-0.1.9-windows-x64-setup.exe](https://github.com/hannes-wan/type-pad-official/releases/download/v0.1.9/type-pad-0.1.9-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/type-pad/download/).
 
@@ -84,7 +84,7 @@ There is no separate edition, subscription, account requirement, activation key,
 
 ### 16-pad keyboard drum stage
 
-![16-pad keyboard drum stage — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/keyboard-drum-pad-stage-f25b89e2e5.webp)
+![16-pad keyboard drum stage — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/keyboard-drum-pad-stage-8aa892e2d8.webp)
 
 The 808 Classic kit in the dark theme, with 16 keyboard pads, a live waveform, Pad Sculptor and the step sequencer.
 
@@ -96,13 +96,13 @@ Play the Trap Heavy kit and follow the host tempo and step sequence in the plug-
 
 ### Shape the master bus
 
-![Shape the master bus — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/master-bus-fx-synthwave-1de471fdc1.webp)
+![Shape the master bus — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/master-bus-fx-synthwave-b901e81471.webp)
 
 With Synthwave FM selected, adjust punch, drive, compression, reverb and delay before the limiter.
 
 ### 909 Club in the light theme
 
-![909 Club in the light theme — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/porcelain-light-909-club-31dbee15d3.webp)
+![909 Club in the light theme — Type Pad](https://images.hannes-software.com/assets/type-pad/screenshots/porcelain-light-909-club-5189026a27.webp)
 
 The 909 Club kit with its Pad Sculptor controls, choke groups and 16-step pattern in the light theme.
 
@@ -120,9 +120,9 @@ Type Pad is a desktop workflow. Your working files stay on the machine unless yo
 ## Frequently asked questions
 
 <details>
-<summary><strong>Is Type Pad completely free, including the VST3 plugin?</strong></summary>
+<summary><strong>Can I use Type Pad for free on commercial tracks?</strong></summary>
 
-Yes. The standalone drum machine and VST3 instrument are free. The Mac installer also includes an AU instrument. All six kits are included, and you can load your own samples without an account.
+Yes. You can make music for commercial release with the free standalone drum machine, VST3 plugin or Mac AU plugin. All six kits are included. You can load your own samples without an account. Samples you import are subject to their own licenses.
 
 </details>
 
